@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070433729648",
+    "project_id": "finalumerhaider",
+    "storage_bucket": "finalumerhaider.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070433729648:android:06da455061bd5659c388b5",
+        "android_client_info": {
+          "package_name": "com.example.final_umer_haider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTJD_qNwHib0QMZWSirnzYtMTeMw4zL0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
